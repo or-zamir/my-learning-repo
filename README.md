@@ -1,1 +1,1 @@
-# my-learning-repo-gitlab
+# my-learning-repo
